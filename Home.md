@@ -1,4 +1,4 @@
-                                                   **STEP**
+                                                     STEP
 
 INTRODUCTION :
 STEP is an acronym for Solution To Every Problem .It is a social networking platform made for students and other people.
